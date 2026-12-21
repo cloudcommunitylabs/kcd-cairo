@@ -351,7 +351,7 @@ export default function IndexPage() {
             <div className="kcd-involve-grid">
               <div className="kcd-involve">
                 <h3>Speakers</h3>
-                <p>Have a story about running cloud native in production? The call for proposals opens soon.</p>
+                <p>Have a story about running cloud native in production? {lifecycle.isCfpOpen ? "The call for proposals is open until 7 February 2027." : "The call for proposals opens soon."}</p>
                 {lifecycle.isCfpOpen ? (
                   <a href={links.cfp} className="kcd-button kcd-button-primary" target="_blank" rel="noopener noreferrer">
                     Submit a talk
