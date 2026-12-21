@@ -25,12 +25,12 @@
   "links": {
     "website": "",
     "email": "",
-    "linkedin": "",
-    "twitter": "",
+    "linkedin": "https://www.linkedin.com/company/kcd-cairo/",
+    "twitter": "https://x.com/KCDCairo",
     "cncfCommunity": "",
-    "cfp": "",
+    "cfp": "https://sessionize.com/kcd-cairo-2027",
     "registration": "",
-    "sponsorProspectus": "",
+    "sponsorProspectus": "https://canva.link/53n1rp9nmep6ob6",
     "volunteer": "",
     "kcdProgram": "https://www.cncf.io/kcds/",
     "cncf": "https://www.cncf.io/"
@@ -40,17 +40,38 @@
     "constantContactFormId": "a539b1a8-b115-4dec-9f68-e4b018488b17",
     "constantContactAccountId": "26e3db1f65849647142c97ca07e9886a",
     "title": "Get KCD Cairo updates",
-    "text": "Be the first to hear when the call for proposals opens and tickets go on sale. No spam, unsubscribe any time."
+    "text": "Be the first to hear when tickets go on sale and the schedule is announced. No spam, unsubscribe any time."
   },
   "sections": {
     "about": true,
     "getInvolved": true,
-    "keyDates": false,
+    "keyDates": true,
     "sponsors": false,
     "speakers": false,
     "schedule": false,
     "team": false,
     "legal": false
   },
-  "keyDates": []
+  "keyDates": [
+    {
+      "date": "27 Dec 2026",
+      "label": "Call for proposals opens"
+    },
+    {
+      "date": "7 Feb 2027",
+      "label": "Call for proposals closes (23:59 Cairo time)"
+    },
+    {
+      "date": "1 Mar 2027",
+      "label": "Speakers notified"
+    },
+    {
+      "date": "8 Mar 2027",
+      "label": "Schedule announced"
+    },
+    {
+      "date": "16 Apr 2027",
+      "label": "KCD Cairo 2027"
+    }
+  ]
 }
