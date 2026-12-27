@@ -345,8 +345,9 @@ export default function IndexPage() {
             <p className="kcd-eyebrow">Get involved</p>
             <h2 className="kcd-title">Speak. Sponsor. Volunteer.</h2>
             <p className="kcd-lead">
-              Call for proposals, sponsorship packages, volunteering and registration for {eventData.name}{" "}
-              will be announced right here.
+              {lifecycle.isCfpOpen
+                ? <>The call for proposals and sponsorship packages for {eventData.name} are open. Volunteering and registration will be announced right here.</>
+                : <>Call for proposals, sponsorship packages, volunteering and registration for {eventData.name}{" "}will be announced right here.</>}
             </p>
             <div className="kcd-involve-grid">
               <div className="kcd-involve">
