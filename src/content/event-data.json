@@ -42,6 +42,12 @@
     "title": "Get KCD Cairo updates",
     "text": "Be the first to hear when tickets go on sale and the schedule is announced. No spam, unsubscribe any time."
   },
+  "sponsorship": {
+    "showForm": true,
+    "title": "Sponsor KCD Cairo",
+    "text": "Put your brand in front of Egypt's cloud native community. Leave your details and we'll get back to you, or start with the prospectus.",
+    "tiers": ["Diamond", "Platinum", "Gold", "Bronze", "Community"]
+  },
   "sections": {
     "about": true,
     "getInvolved": true,

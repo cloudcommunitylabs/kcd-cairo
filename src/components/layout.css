@@ -1064,6 +1064,74 @@ section[id] {
   }
 }
 
+.kcd-section-sponsor {
+  background: linear-gradient(180deg, #ffffff 0%, var(--kcd-sand-pale) 100%);
+}
+
+.kcd-section-sponsor .kcd-updates-copy .kcd-button {
+  margin-top: 1.5rem;
+}
+
+.kcd-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.kcd-form-wide {
+  grid-column: 1 / -1;
+}
+
+.kcd-form-field label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--kcd-navy);
+  font-weight: 600;
+}
+
+.kcd-form-optional {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.kcd-form-field input,
+.kcd-form-field select,
+.kcd-form-field textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #7c8aa3;
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.kcd-form-field textarea {
+  resize: vertical;
+}
+
+.kcd-form-field input:focus-visible,
+.kcd-form-field select:focus-visible,
+.kcd-form-field textarea:focus-visible {
+  outline: 3px solid var(--kcd-sky);
+  outline-offset: 1px;
+}
+
+.kcd-form-status {
+  margin: 0;
+}
+
+.kcd-form-status:empty {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .kcd-form {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 600px) {
   .kcd-updates-loading {
     min-height: 32.5rem;

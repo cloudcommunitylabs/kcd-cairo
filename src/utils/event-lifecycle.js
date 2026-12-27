@@ -18,6 +18,7 @@ export function getEventLifecycle(eventData) {
     isCfpOpen: hasLink(links.cfp),
     isRegistrationOpen: hasLink(links.registration),
     isSponsorProspectusVisible: hasLink(links.sponsorProspectus),
+    isSponsorFormVisible: Boolean(eventData.sponsorship && eventData.sponsorship.showForm),
     isVolunteerFormVisible: hasLink(links.volunteer),
     hasContactEmail: hasLink(links.email),
     hasLinkedIn: hasLink(links.linkedin),

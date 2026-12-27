@@ -5,6 +5,7 @@ import eventData from "../content/event-data.json";
 import { getEventLifecycle } from "../utils/event-lifecycle";
 import { getCalendarFileName, getEventDates, getEventPlace, getGoogleCalendarUrl } from "../utils/event-details";
 import useSiteUrl from "../hooks/use-site-url";
+import SponsorForm from "../components/sponsor-form";
 import NewsletterSignup, { NEWSLETTER_WIDGET_SRC, hasNewsletterForm } from "../components/newsletter-signup";
 
 const SKYLINE = "/brand/kcd-cairo-skyline.svg";
@@ -150,7 +151,9 @@ export default function IndexPage() {
     lifecycle.isRegistrationOpen && { href: links.registration, label: "Register now", kind: "primary" },
     newsletterReady && { href: "#updates", label: "Get updates", kind: "primary", internal: true },
     lifecycle.isCfpOpen && { href: links.cfp, label: "Submit a talk", kind: "accent" },
-    lifecycle.isSponsorProspectusVisible && { href: links.sponsorProspectus, label: "Sponsor KCD Cairo", kind: "ghost" },
+    lifecycle.isSponsorFormVisible
+      ? { href: "#sponsor", label: "Sponsor KCD Cairo", kind: "ghost", internal: true }
+      : lifecycle.isSponsorProspectusVisible && { href: links.sponsorProspectus, label: "Sponsor KCD Cairo", kind: "ghost" },
   ].filter(Boolean);
 
   const socialActions = [
@@ -364,7 +367,11 @@ export default function IndexPage() {
               <div className="kcd-involve">
                 <h3>Sponsors</h3>
                 <p>Put your brand in front of Egypt's cloud native community and support a community-run event.</p>
-                {lifecycle.isSponsorProspectusVisible ? (
+                {lifecycle.isSponsorFormVisible ? (
+                  <a href="#sponsor" className="kcd-button kcd-button-primary">
+                    Become a sponsor
+                  </a>
+                ) : lifecycle.isSponsorProspectusVisible ? (
                   <a href={links.sponsorProspectus} className="kcd-button kcd-button-primary" target="_blank" rel="noopener noreferrer">
                     View the prospectus
                   </a>
@@ -405,6 +412,14 @@ export default function IndexPage() {
             )}
           </div>
         </section>
+      )}
+
+      {lifecycle.isSponsorFormVisible && (
+        <SponsorForm
+          sponsorship={eventData.sponsorship}
+          prospectusUrl={links.sponsorProspectus}
+          contactUrl={links.linkedin}
+        />
       )}
     </Layout>
   );

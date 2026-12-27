@@ -71,6 +71,7 @@ Everything visible on the landing page is driven by **`src/content/event-data.js
 | `links.registration` | Shows the **Register** button in the navbar and hero. |
 | `links.cfp` | Shows **Call for Proposals** in the navbar and **Submit a talk** buttons. |
 | `links.sponsorProspectus` | Shows **Sponsor KCD Cairo** / **View the prospectus** buttons. |
+| `sponsorship.showForm`, `sponsorship.title`, `sponsorship.text`, `sponsorship.tiers` | The sponsor form section. While `showForm` is `true`, the sponsor buttons lead to the form and the prospectus link sits beside it. See [Sponsor form](#-sponsor-form). |
 | `links.volunteer` | Shows the **Volunteer** button. |
 | `links.email` | Shows the contact email in the footer and a **Talk to us** sponsor button. |
 | `links.linkedin`, `links.twitter`, `links.cncfCommunity` | Social links in the hero and footer. |
@@ -80,6 +81,10 @@ Everything visible on the landing page is driven by **`src/content/event-data.js
 | `newsletter.constantContactFormId`, `newsletter.constantContactAccountId` | The "Stay in the loop" sign-up section (Constant Contact inline form) plus a **Get updates** button in the hero. See [Email sign-up](#-email-sign-up-constant-contact). |
 
 Leave a link as an empty string (`""`) to keep it hidden.
+
+### 🤝 Sponsor form
+
+The form posts to `/api/sponsor`, a Cloudflare Pages Function (`functions/api/sponsor.js`) that creates an item on the "Interest form" board in monday, tagged KCD Cairo. It needs one secret on the Pages project, `MONDAY_API_TOKEN`, set for both Production and Preview. Redeploy after adding it: a new value only applies to new deployments. Without it the form shows an error and offers LinkedIn instead.
 
 ### 📅 Add to calendar
 
